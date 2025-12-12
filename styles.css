@@ -1,0 +1,217 @@
+body {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #4a9149;
+  color: #333;
+  scroll-behavior: smooth;
+}
+.header-container {
+  background-color: #2f6631;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 5px 5px 0 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+.field {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 800px;
+  margin: 0 auto;
+  border: 5px solid #ffffff;
+  box-shadow: inset 0 0 10px #3a3939 ;
+  margin-top: 30px;
+  background: #308430;
+  background: linear-gradient(0deg, #244b24c7 0%, #4fcf407a 72%);
+  margin-bottom: 20px;
+}
+.goal-line-left{
+    position: absolute;
+    background-color: white;
+    width: 10px; 
+    height: 120px; 
+    top: 347px;
+    transform: translateY(-50%);
+    border-radius: 5px; 
+    box-shadow: 0 0 25px 5px #ffffffcc;
+}
+.goal-line-right{
+   position: absolute; 
+   background-color: white;
+    width: 10px; 
+    height: 120px; 
+    top: 295px;
+    left:990px;
+    border-radius: 5px;
+    box-shadow: 0 0 25px 5px #ffffffcc;
+}
+
+
+.center-circle {
+  position: absolute;
+  top: 281px;
+  left: 418px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 25px 5px #ffffffcc;
+}
+.goalkeeper {
+  background-color: #909090;
+  width: 120px;
+  height: 75px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 20px;
+  position: absolute;
+  top: 309px;
+  left:14px;
+}
+.goalkeeper:hover {
+  background-color: #817979;
+  cursor: pointer;
+}
+.paragraph {
+  color: #616161;
+  margin-top: -15px;
+}
+.Midfielder {
+  background-color: #4d90dc;
+  width: 120px;
+  height: 75px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 20px;
+  position: absolute;
+  top: 367px;
+  left: 463px;
+  z-index: 1;
+  color: #ffffff;
+}
+.Midfielder:hover {
+  background-color: #3a7ec7;
+  cursor: pointer;
+}
+.Defender {
+  background-color: #cdd655;
+  width: 120px;
+  height: 75px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 20px;
+  border: 1px solid #000000;
+  position: absolute;
+  top: 429px;
+  left: 474px;
+}
+.Defender:hover {
+  background-color: #eaea62;
+  cursor: pointer;
+}
+.Forward {
+  background-color: #c68439;
+  width: 120px;
+  height: 75px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 20px;
+  position: absolute;
+  top: 309px;
+  right: 40px;
+  color: #ffffff;
+}
+.Forward:hover {
+  background-color: #f9b941;
+  cursor: pointer;
+}
+.Coach {
+  background-color: #6cc276;
+  width: 120px;
+  height: 75px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 20px;
+  position: absolute;
+  top: 300px;
+  right: 300px;
+  color: #ffffff;
+  box-shadow: 0 0 10px 2px #cecececc;
+}
+
+.Coach:hover {
+  background-color: #308430;
+  cursor: pointer;
+}
+
+.players-container {
+  background-color: white;
+}
+.image {
+  width: 100px;
+  border-radius: 70px;
+}
+.players-container {
+  text-align: center;
+  padding: 30px;
+}
+.players {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+.mark {
+  background-color: #909090;
+  padding: 30px;
+  margin-right: 15px;
+  border-radius: 20px;
+}
+.mark:hover{
+    background-color: grey;
+    cursor: pointer;
+}
+.alex {
+  background-color: #cdd655;
+  padding: 30px;
+  margin-right: 15px;
+  border-radius: 20px;
+}
+.alex:hover{
+    background-color: #eaea62;
+    cursor: pointer;
+}
+.lisa {
+  background-color: #4d95dc;
+  padding: 30px;
+  margin-right: 15px;
+  border-radius: 20px;
+}
+.lisa:hover{
+    background-color:#3a7ec7 ;
+    cursor: pointer;
+}
+.tom {
+  background-color: #c68439;
+  padding: 30px;
+  margin-right: 15px;
+  border-radius: 20px;
+}
+.tom:hover{
+    background-color:#f9b941;
+    cursor: pointer;
+}
+.anna {
+  background-color: #6cc276;
+  padding: 30px;
+  border-radius: 20px;
+}
+.anna:hover{
+    background-color: #308430;
+  cursor: pointer;
+
+}
+.icon {
+  width: 30px;
+}
